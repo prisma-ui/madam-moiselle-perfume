@@ -12,7 +12,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Macerate 10 drops sweet orange, 6 bergamot, 5 mandarin, 3 orange blossom in 30ml alcohol; add 5 rose, 4 jasmine, 3 ylang ylang, 2 mimosa; rest 48h, then 3 patchouli, 2 white musk, 2 vanilla, 2 vetiver, 1 tonka, 1 opoponax; age 2 weeks, strain, patch-test first.";
+  "Macerate 10 drops sweet orange, 6 bergamot, 5 mandarin, 3 orange blossom in 30ml alcohol; add 5 rose, 4 jasmine, 3 ylang ylang, 2 mimosa; rest 48h, then 3 patchouli, 2 white musk, 2 vanilla, 2 vetiver, 1 tonka, 1 opoponax; age 2 weeks in amber glass, strain, patch-test first.";
 
 const outputDir = process.argv[3] ?? "/output";
 
